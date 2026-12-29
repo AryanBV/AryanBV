@@ -8,7 +8,7 @@
 
 <!-- SOCIAL BADGES -->
 <a href="https://aryanbv.com"><img src="https://img.shields.io/badge/aryanbv.com-F5A623?style=for-the-badge&logo=safari&logoColor=0A0A0A&labelColor=0A0A0A" /></a>
-<a href="https://www.linkedin.com/in/aryan-b-v-78aa63246/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" /></a>
+<a href="https://www.linkedin.com/in/aryanbv/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" /></a>
 <a href="mailto:aryan@aryanbv.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" /></a>
 <a href="https://pypi.org/project/pdf-edit-engine/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white&labelColor=0A0A0A" /></a>
 <a href="https://www.npmjs.com/package/@aryanbv/pdf-toolkit-mcp"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white&labelColor=0A0A0A" /></a>
@@ -25,6 +25,7 @@ I'm an **AI/ML Engineer & Full-Stack Developer** who ships production-grade syst
 
 When existing PDF libraries silently destroyed fonts and layout, I rebuilt the fix from the content-stream level up. Same approach everywhere: find the real problem, go deep enough to fix it, ship with discipline.
 
+- **Founder:** [Prevyl](https://prevyl.com), working to make exporting from India simpler.
 - **Currently:** extending the PDF trilogy (encrypted, CJK & CFF editing) and building MCP servers that give AI agents real, format-preserving PDF capabilities.
 - **Location:** Bengaluru, India
 - **Certified:** Microsoft Azure AI Fundamentals (AI-900)
@@ -207,7 +208,7 @@ A diabetes-management platform with family-tree visualization, medical-document 
 <br/>
 
 <a href="https://aryanbv.com"><img src="https://img.shields.io/badge/Portfolio-aryanbv.com-F5A623?style=for-the-badge&logo=safari&logoColor=0A0A0A&labelColor=0A0A0A" /></a>
-<a href="https://www.linkedin.com/in/aryan-b-v-78aa63246/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" /></a>
+<a href="https://www.linkedin.com/in/aryanbv/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" /></a>
 <a href="mailto:aryan@aryanbv.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" /></a>
 
 </div>
