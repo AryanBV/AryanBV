@@ -1,16 +1,16 @@
 {
   "user": "AryanBV",
-  "generated_at": "2026-12-30T07:01:34.808Z",
+  "generated_at": "2026-12-30T19:50:05.932Z",
   "method": "cloc on shallow-cloned repos; programming languages only (data/config/markup excluded)",
   "owned_repos": 35,
   "cloned_repos": 35,
-  "total_loc": 194182,
+  "total_loc": 194202,
   "top_language": "TypeScript",
-  "top_loc": 111582,
+  "top_loc": 111586,
   "top_percentage": 57.5,
   "by_language": {
-    "TypeScript": 111582,
-    "Python": 41067,
+    "TypeScript": 111586,
+    "Python": 41083,
     "SQL": 22808,
     "JavaScript": 17541,
     "JSX": 459,
@@ -22,9 +22,9 @@
   },
   "all_languages_including_non_code": {
     "JSON": 1145140,
-    "TypeScript": 111582,
-    "Python": 41067,
-    "Markdown": 39971,
+    "TypeScript": 111586,
+    "Python": 41083,
+    "Markdown": 39979,
     "SQL": 22808,
     "JavaScript": 17541,
     "CSS": 9349,
@@ -35,7 +35,7 @@
     "Java": 309,
     "XML": 275,
     "SVG": 228,
-    "TOML": 188,
+    "TOML": 187,
     "Prisma Schema": 183,
     "Bourne Shell": 151,
     "Gradle": 74,
@@ -52,16 +52,16 @@
   "cloc_header": {
     "cloc_url": "github.com/AlDanial/cloc",
     "cloc_version": "2.06",
-    "elapsed_seconds": 2.62999296188354,
+    "elapsed_seconds": 3.47123408317566,
     "n_files": 2102,
-    "n_lines": 1472268,
-    "files_per_second": 799.241682568836,
-    "lines_per_second": 559799.216704212
+    "n_lines": 1472303,
+    "files_per_second": 605.54832939327,
+    "lines_per_second": 424143.968606422
   },
   "cloc_sum": {
-    "blank": 39132,
-    "comment": 38627,
-    "code": 1394509,
+    "blank": 39139,
+    "comment": 38628,
+    "code": 1394536,
     "nFiles": 2102
   }
 }
