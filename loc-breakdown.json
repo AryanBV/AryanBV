@@ -1,6 +1,6 @@
 {
   "user": "AryanBV",
-  "generated_at": "2026-12-30T19:50:05.932Z",
+  "generated_at": "2026-12-31T07:05:34.283Z",
   "method": "cloc on shallow-cloned repos; programming languages only (data/config/markup excluded)",
   "owned_repos": 35,
   "cloned_repos": 35,
@@ -52,11 +52,11 @@
   "cloc_header": {
     "cloc_url": "github.com/AlDanial/cloc",
     "cloc_version": "2.06",
-    "elapsed_seconds": 3.47123408317566,
+    "elapsed_seconds": 4.1914918422699,
     "n_files": 2102,
     "n_lines": 1472303,
-    "files_per_second": 605.54832939327,
-    "lines_per_second": 424143.968606422
+    "files_per_second": 501.492088998476,
+    "lines_per_second": 351259.898719659
   },
   "cloc_sum": {
     "blank": 39139,
