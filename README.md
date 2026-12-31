@@ -1,217 +1,40 @@
-<div align="center">
+<p align="center"><a href="https://aryanbv.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Aryan B V, AI engineer in Bengaluru, founder of Prevyl. I turn business problems into production software."></picture></a></p>
 
-<!-- HEADER BANNER -->
-<img width="100%" src="https://raw.githubusercontent.com/AryanBV/AryanBV/main/assets/header.svg" alt="Aryan B V — Engineer who ships." />
+<p align="center">
+<a href="https://aryanbv.com/projects/ajsp-manager"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/ajsp-manager-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/ajsp-manager-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/ajsp-manager-dark.svg"><img src="assets/ajsp-manager-light.svg" alt="AJSP Manager, in daily use. Before: 15 years of Excel files that broke as they grew. Now: one app, on the two phones behind the counter."></picture></a>
+<a href="https://prevyl.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/prevyl-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/prevyl-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/prevyl-dark.svg"><img src="assets/prevyl-light.svg" alt="Prevyl, my company, just begun. Before: the paperwork between a maker and a buyer abroad. Now: still writing this line."></picture></a>
+<a href="https://aryanbv.com/projects/trade-code"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hs-code-classifier-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hs-code-classifier-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hs-code-classifier-dark.svg"><img src="assets/hs-code-classifier-light.svg" alt="HS Code Classifier, offline while I improve it. Before: 12,460 export codes to search by hand. Now: one code, with the rule behind it quoted."></picture></a>
+<a href="https://aryanbv.com/projects/pdf-edit-engine"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pdf-tools-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/pdf-tools-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pdf-tools-dark.svg"><img src="assets/pdf-tools-light.svg" alt="PDF tools, on PyPI and npm. Before: a white box painted over the old words. Now: the words themselves, changed inside the file."></picture></a>
+<a href="https://aryanbv.com/projects/lumina-crafts"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/lumina-crafts-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/lumina-crafts-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/lumina-crafts-dark.svg"><img src="assets/lumina-crafts-light.svg" alt="Lumina Crafts, built, not open yet. A candle shop, from the shelf to the checkout, waiting for its owner to open it."></picture></a>
+<a href="https://github.com/AryanBV/SMART_MED_2.0"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/smart-med-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/smart-med-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/smart-med-dark.svg"><img src="assets/smart-med-light.svg" alt="SMART_MED, prototype. Before: a prescription nobody at home can read. Now: the names of the medicines, from one photo."></picture></a>
+</p>
 
-<!-- TYPING SVG (self-hosted, SMIL-animated) -->
-<img src="https://raw.githubusercontent.com/AryanBV/AryanBV/main/assets/typing.svg" alt="I turn business problems into production software" />
+The first one is my family's shop. They sell three-wheeler spares in Kodagu, and the app has taken the place of their Excel files. There is more about each project on [aryanbv.com](https://aryanbv.com).
 
-<!-- SOCIAL BADGES -->
-<a href="https://aryanbv.com"><img src="https://img.shields.io/badge/aryanbv.com-F5A623?style=for-the-badge&logo=safari&logoColor=0A0A0A&labelColor=0A0A0A" /></a>
-<a href="https://www.linkedin.com/in/aryanbv/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" /></a>
-<a href="mailto:aryan@aryanbv.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" /></a>
-<a href="https://pypi.org/project/pdf-edit-engine/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white&labelColor=0A0A0A" /></a>
-<a href="https://www.npmjs.com/package/@aryanbv/pdf-toolkit-mcp"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white&labelColor=0A0A0A" /></a>
+### Try something
 
-</div>
+```sh
+# Let an AI assistant make, fill in, merge and search PDFs
+claude mcp add pdf-toolkit -- npx -y @aryanbv/pdf-toolkit-mcp
 
----
+# Let it change the words in one
+claude mcp add pdf-edit-mcp -- uvx pdf-edit-mcp
 
-## About Me
+# Or do that yourself, from Python
+pip install pdf-edit-engine
+```
 
-> _"Find the real problem, build what actually fixes it."_
+### Read something
 
-I'm an **AI/ML Engineer & Full-Stack Developer** who ships production-grade systems end to end. My PDF library `pdf-edit-engine` — **1,215 tests** (801 unit + 414 invariant probes), **88% coverage**, validated at 100% character agreement across Chrome, Google Docs, reportlab & pikepdf output — is published on PyPI, and the two MCP servers I built around it expose **60 tools** to AI agents.
+- [**agent-eval-harness**](https://github.com/AryanBV/agent-eval-harness) grades AI agents the same way every time, with fixed checks and nothing to install.
+- [**hs-code-classifier**](https://github.com/AryanBV/hs-code-classifier) picks one export code from 12,460. A last step without AI checks that its quote is real.
+- [**spark-probe**](https://github.com/AryanBV/spark-probe) catches AI servers that answer fluently and wrongly.
+- [**tools**](tools) draws the headline and the cards on this page, with a few scripts and no packages.
 
-When existing PDF libraries silently destroyed fonts and layout, I rebuilt the fix from the content-stream level up. Same approach everywhere: find the real problem, go deep enough to fix it, ship with discipline.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AryanBV/AryanBV/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/AryanBV/AryanBV/output/github-contribution-grid-snake.svg" alt="A snake eats its way through my last year of contributions."></picture></p>
 
-- **Founder:** [Prevyl](https://prevyl.com), working to make exporting from India simpler.
-- **Currently:** extending the PDF trilogy (encrypted, CJK & CFF editing) and building MCP servers that give AI agents real, format-preserving PDF capabilities.
-- **Location:** Bengaluru, India
-- **Certified:** Microsoft Azure AI Fundamentals (AI-900)
-- **Education:** B.Tech in AI & ML — M S Ramaiah University of Applied Sciences
+### Write to me
 
----
+I take on freelance and contract work: web apps, AI features, tools for AI assistants, Python. Most of it is TypeScript, React, Next.js, Python and Postgres. I usually reply within a day.
 
-## Tech Stack
-
-<div align="center">
-
-**`BUILD`** — Frontend & backend code
-
-<img src="https://raw.githubusercontent.com/AryanBV/AryanBV/main/assets/tech-build.svg" alt="Next.js · React · TypeScript · Python · Tailwind · NestJS · Express" />
-
-**`INTEGRATE`** — APIs, databases, AI
-
-<img src="https://raw.githubusercontent.com/AryanBV/AryanBV/main/assets/tech-integrate.svg" alt="Supabase · PostgreSQL · Claude · OpenAI · Razorpay" />
-
-**`SHIP`** — Deploy & validate
-
-<img src="https://raw.githubusercontent.com/AryanBV/AryanBV/main/assets/tech-ship.svg" alt="Vercel · Railway · GitHub · pytest · Zod · PWA" />
-
-</div>
-
----
-
-## Featured Projects — The PDF Trilogy
-
-<div align="center">
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<br/>
-<a href="https://github.com/AryanBV/pdf-edit-engine"><strong>pdf-edit-engine</strong></a>
-<br/>
-<sub>Python · <a href="https://pypi.org/project/pdf-edit-engine/"><img src="https://img.shields.io/pypi/v/pdf-edit-engine?style=flat-square&logo=pypi&logoColor=white&labelColor=0A0A0A&color=F5A623" alt="PyPI version" /></a></sub>
-<br/><br/>
-<code>pip install pdf-edit-engine</code>
-<br/><br/>
-<em>Format-preserving PDF text editing<br/>at the content-stream level</em>
-<br/><br/>
-<strong>1,215 tests</strong>
-<br/>
-<sub>801 unit + 414 invariant probes · 88% coverage<br/>edits encrypted, CJK &amp; CFF PDFs</sub>
-<br/><br/>
-</td>
-<td width="33%" valign="top" align="center">
-<br/>
-<a href="https://github.com/AryanBV/pdf-edit-mcp"><strong>pdf-edit-mcp</strong></a>
-<br/>
-<sub>Python (FastMCP) · <a href="https://pypi.org/project/pdf-edit-mcp/"><img src="https://img.shields.io/pypi/v/pdf-edit-mcp?style=flat-square&logo=pypi&logoColor=white&labelColor=0A0A0A&color=F5A623" alt="PyPI version" /></a></sub>
-<br/><br/>
-<code>uvx pdf-edit-mcp</code>
-<br/><br/>
-<em>38-tool MCP server for<br/>format-preserving PDF editing</em>
-<br/><br/>
-<strong>38 tools</strong>
-<br/>
-<sub>7 categories · 3 prompts · engine in-process</sub>
-<br/><br/>
-</td>
-<td width="33%" valign="top" align="center">
-<br/>
-<a href="https://github.com/AryanBV/pdf-toolkit-mcp"><strong>pdf-toolkit-mcp</strong></a>
-<br/>
-<sub>TypeScript · <a href="https://www.npmjs.com/package/@aryanbv/pdf-toolkit-mcp"><img src="https://img.shields.io/npm/v/@aryanbv/pdf-toolkit-mcp?style=flat-square&logo=npm&logoColor=white&labelColor=0A0A0A&color=F5A623" alt="npm version" /></a></sub>
-<br/><br/>
-<code>npx @aryanbv/pdf-toolkit-mcp</code>
-<br/><br/>
-<em>Zero-config MCP server for<br/>creating and manipulating PDFs</em>
-<br/><br/>
-<strong>22 tools</strong>
-<br/>
-<sub>160 tests · MCP Registry listed</sub>
-<br/><br/>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## Production & Client Work
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<strong>AJSP Manager</strong> &nbsp;·&nbsp; <sub>private client project</sub>
-<br/><br/>
-A business-management system <strong>running in production</strong> for an automotive spare-parts retailer — it replaced a 15-year Excel workflow. 500+ SKU inventory, purchase invoicing with multi-file uploads, partial-payment & loan/EMI tracking, and monthly financial summaries with Excel export. Built on Server Actions only, deployed as an installable PWA.
-<br/><br/>
-<sub><strong>Next.js 16 · React 19 · TypeScript · Supabase · PostgreSQL · PWA</strong></sub>
-</td>
-<td width="50%" valign="top">
-<strong>Lumina Crafts</strong> &nbsp;·&nbsp; <a href="https://lumina-crafts.vercel.app">Live</a> · <a href="https://github.com/AryanBV/lumina-crafts">Code</a>
-<br/><br/>
-A full-stack e-commerce platform for handcrafted candles with a full <strong>Razorpay checkout</strong> (UPI, cards, net-banking, wallets, plus COD — integrated in test mode while the client prepares their product line), a category-filtered catalog, realtime cart, and guest checkout — shipped on Vercel with sub-2s loads.
-<br/><br/>
-<sub><strong>Next.js 14 · TypeScript · Supabase · Razorpay · Zustand</strong></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<strong>HS Code Classifier</strong> &nbsp;·&nbsp; <a href="https://hs-code-classifier.vercel.app">Live</a> · <a href="https://github.com/AryanBV/hs-code-classifier">Code</a>
-<br/><br/>
-An <strong>AI tool that classifies products to the correct Indian HS export codes</strong> — built for the realities of SME export paperwork, where a wrong code means customs delays and penalties.
-<br/><br/>
-<sub><strong>Next.js · TypeScript · OpenAI · Supabase · Prisma · Tailwind</strong></sub>
-</td>
-<td width="50%" valign="top">
-<strong>Smart Med</strong> &nbsp;·&nbsp; <a href="https://github.com/AryanBV/SMART_MED_2.0">Code</a>
-<br/><br/>
-A diabetes-management platform with family-tree visualization, medical-document <strong>OCR</strong> for prescription digitization, and role-based access (patient / family / doctor) enforced at the database level.
-<br/><br/>
-<sub><strong>React · TypeScript · Express · Supabase · Tesseract.js</strong></sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<!-- MOST USED LANGUAGES — accurate cloc-based count -->
-<img width="80%" src="https://raw.githubusercontent.com/AryanBV/AryanBV/output/languages.svg" alt="Most used languages by lines of code (counted by cloc across all owned repos)" />
-
-<br/><br/>
-
-<!-- LINES OF CODE — cloc-counted across all owned public repos -->
-<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAryanBV%2FAryanBV%2Foutput%2Floc.json" alt="Total lines of code across owned public repos" />
-&nbsp;&nbsp;
-<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAryanBV%2FAryanBV%2Foutput%2Floc-top-language.json" alt="Top language by lines of code" />
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AryanBV/AryanBV/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AryanBV/AryanBV/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/AryanBV/AryanBV/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
----
-
-## Education & Certifications
-
-<div align="center">
-
-| | Credential |
-|:---:|:---|
-| ![Microsoft](https://img.shields.io/badge/Microsoft-Certified-F5A623?style=for-the-badge&logo=microsoft&logoColor=0A0A0A&labelColor=0A0A0A) | **Azure AI Fundamentals (AI-900)** — Credential ID: 878ECBC7C3BE4794 · 2024 |
-| ![MERN](https://img.shields.io/badge/Apna_College-Delta_MERN-FF6B35?style=for-the-badge&labelColor=0A0A0A) | **Full Stack Web Development — Delta Batch** · 2024 |
-| ![DSA](https://img.shields.io/badge/Apna_College-Alpha_DSA-FF6B35?style=for-the-badge&labelColor=0A0A0A) | **Java & Data Structures — Alpha Batch** · 2023 |
-| ![University](https://img.shields.io/badge/B.Tech-AI_%26_ML-F5A623?style=for-the-badge&labelColor=0A0A0A) | **M S Ramaiah University of Applied Sciences** · 2021–2025 · GPA 8.0/10 |
-
-</div>
-
----
-
-## Let's Connect
-
-<div align="center">
-
-**Open for freelance & contract engineering** — I build and ship production systems end to end, from data model to deployed PWA. Have a hard problem or a product to build? I usually reply within a day.
-
-<br/>
-
-<a href="https://aryanbv.com"><img src="https://img.shields.io/badge/Portfolio-aryanbv.com-F5A623?style=for-the-badge&logo=safari&logoColor=0A0A0A&labelColor=0A0A0A" /></a>
-<a href="https://www.linkedin.com/in/aryanbv/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A" /></a>
-<a href="mailto:aryan@aryanbv.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A" /></a>
-
-</div>
-
-<!-- FOOTER BANNER -->
-<img width="100%" src="https://raw.githubusercontent.com/AryanBV/AryanBV/main/assets/footer.svg" alt="" />
+[aryan@aryanbv.com](mailto:aryan@aryanbv.com) or [LinkedIn](https://www.linkedin.com/in/aryanbv/). My [résumé](https://aryanbv.com/Aryan_BV_Resume_2026.pdf) and certificates are on the website.
